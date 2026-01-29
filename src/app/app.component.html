@@ -1,4 +1,5 @@
 <h1>ngFor Example</h1>
+
 <ul>
   <li *ngFor="let movie of vijayMovies">{{ movie }}</li>
 </ul>
@@ -33,3 +34,30 @@
     {{ movie }}
   </li>
 </ul>
+
+<h1>ngIf Example</h1>
+
+<p *ngIf="true">Now you can see me</p>
+<p *ngIf="false">Now you can't see me</p>
+
+<input type="checkbox" [(ngModel)]="showMe" />
+<p *ngIf="showMe">Hii, You can also see me now</p>
+
+<h1>ngSwitch Example</h1>
+
+<div [ngSwitch]="role">
+  <p *ngSwitchCase="'admin'">Admin Panel</p>
+  <p *ngSwitchCase="'user'">User Dashboard</p>
+  <p *ngSwitchDefault>Guest View</p>
+</div>
+
+<h1>ngClass Example</h1>
+
+<p [ngClass]="['primary', 'big']">Using ngClass</p>
+
+Apply Red<input type="checkbox" [(ngModel)]="applyRed" />
+<p [ngClass]="{ primary: applyRed }">Sample Text</p>
+
+<h1>ngStyle Example</h1>
+
+<p [ngStyle]="{ color: 'red', 'font-size': '25px' }">Using ngStyle</p>

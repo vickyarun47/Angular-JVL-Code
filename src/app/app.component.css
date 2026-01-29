@@ -1,6 +1,15 @@
+/* ngFor Example */
 .even-item {
   background-color: antiquewhite;
 }
 .odd-item {
   background-color: gray;
+}
+
+/* ngClass Example */
+.primary {
+  color: red;
+}
+.big {
+  font-size: 25px;
 }
