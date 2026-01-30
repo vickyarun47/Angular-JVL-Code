@@ -7,5 +7,5 @@ import { Component, Input } from '@angular/core';
   styleUrl: './child.component.css',
 })
 export class ChildComponent {
-  @Input() childname: string[] = [];
+  @Input() childName!: string;
 }
